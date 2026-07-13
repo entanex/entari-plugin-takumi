@@ -95,7 +95,21 @@ image = template2img(
 - [`examples/custom_card.py`](./examples/custom_card.py)：自定义 HTML、CSS 与内存图片
 - [`examples/template_card.py`](./examples/template_card.py)：Jinja 模板卡片
 
-## 相关项目
+## 相关
 
 - [`BalconyJH/takumi-py`](https://github.com/BalconyJH/takumi-py)：为 Takumi Rust 渲染器提供了 Python
 - [`GraiaCommunity/graiax-text2img-playwright`](https://github.com/GraiaCommunity/graiax-text2img-playwright)：基于 Playwright 的适用于 Graia 的文转图工具
+
+## 许可证
+
+本项目使用 [MIT](./LICENSE) 许可证开源
+
+```txt
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
