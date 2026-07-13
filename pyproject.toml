@@ -1,29 +1,34 @@
 [project]
-name = "python-uv-template"
+name = "entari-plugin-takumi"
 version = "0.1.0"
-description = "Add your description here"
+description = "Takumi service for Entari"
 authors = [
-    { name = "Your Name", email = "you@example.com" },
+    { name = "KomoriDev ", email = "mute231010@gmail.com" },
 ]
 license = { text = "MIT" }
 readme = "README.md"
 keywords = []
 
 requires-python = ">=3.10"
-dependencies = []
+dependencies = [
+    "arclet-entari[full]>=0.18.4",
+    "markdown-it-py[linkify,plugins]>=3.0.0",
+    "mdit-py-emoji>=0.1.1",
+    "pygments>=2.20.0",
+    "satori-python-adapter-onebot11>=0.5.0",
+    "takumi-py>=0.2.0",
+]
 
 [project.urls]
-homepage = ""
-repository = ""
+homepage = "https://github.com/entanex/entari-plugin-takumi"
+repository = "https://github.com/entanex/entari-plugin-takumi"
 
 [dependency-groups]
 dev = [
+    "entari-plugin-server>=0.7.3",
     "pre-commit>=4.2.0",
     "ruff>=0.12.0",
 ]
-
-[tool.uv.build-backend]
-module-root = ""
 
 [tool.ruff]
 line-length = 88

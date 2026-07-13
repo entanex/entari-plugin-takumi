@@ -1,0 +1,81 @@
+# $schema: entari.schema.json
+basic:
+  network:
+    - type: ws
+      host: 127.0.0.1
+      port: 2310
+      path: satori
+  prefix: ["/"]
+  external_dirs:
+    - examples
+  log:
+    level: debug
+  schema: true
+
+plugins:
+  $prefix:
+    - key: ""
+      plugins:
+        - basic_render
+        - custom_card
+        - template_card
+
+  ::auto_reload:
+    watch_dirs: ["."]
+
+  .record_message:
+    record_send: true
+
+  server:
+    port: 2310
+    path: satori
+    adapters:
+      - $path: "@onebot11.reverse"
+
+  takumi:
+    load_default_fonts: true
+
+    fonts: []
+    # fonts:
+    #   - path: ./assets/NotoSansCJKsc-Regular.otf
+    #     name: Noto Sans CJK SC
+    #     weight: 400
+    #     style: normal
+    #     generic_family: sans-serif
+
+    render:
+      # null 表示根据内容自动计算对应尺寸。
+      width: 800
+      height:
+      format: png
+      quality:
+      lossless:
+      font_size: 16.0
+      device_pixel_ratio: 1.0
+      draw_debug_border: false
+      font_families:
+      # 注册上述中文字体后可改为：
+      # font_families: ["Noto Sans CJK SC"]
+      lang: zh-CN
+
+    html:
+      presets: chromium
+      tailwind_property:
+      max_depth: 64
+
+    styles:
+      builtin_css:
+        - reset
+        - github
+        - one_dark
+        - container
+      css_files: []
+      # 全局加载额外 CSS：
+      # css_files:
+      #   - ./examples/styles/score-card.css
+      # 设为 null 可保留透明背景。
+      background_color: "#fafafac0"
+
+  ~basic_render: {}
+  ~custom_card: {}
+  ~template_card: {}
